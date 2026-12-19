@@ -6,7 +6,6 @@
 
 <div align="center">
 
-
 ### yo, i'm rizky 👋
 
 `founder of pandoo studio` · `student` · `developer` · `ui/ux enjoyer`
