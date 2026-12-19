@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:000000&height=180&section=header&text=Rizky%20Mustafa%20Afrino&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=student%20%7C%20developer%20%7C%20builder&descAlignY=58&descSize=16&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:000000&height=180&section=header&text=Rizky%20Mustafa%20Afrino&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=founder%20of%20pandoo%20studio%20%7C%20developer%20%7C%20builder&descAlignY=58&descSize=16&animation=fadeIn"/>
 
 </div>
 
 <div align="center">
 
+<img src="./pandoo-logo.png" width="75" alt="Pandoo Studio Logo"/>
+
 ### yo, i'm rizky 👋
 
-`student` · `developer` · `ui/ux enjoyer`
+`founder of pandoo studio` · `student` · `developer` · `ui/ux enjoyer`
 
 Building things, breaking things,
 then figuring out why they broke.
@@ -28,6 +30,7 @@ then figuring out why they broke.
 
 ### `01` — about me
 
+> 🐼 founder of **Pandoo Studio**
 > 🏫 vocational student from **Semarang Regency, Indonesia**
 > 💻 learning how to build stuff for the web
 > 🎨 interested in UI/UX & visual design
@@ -36,7 +39,7 @@ then figuring out why they broke.
 ```js
 const rizky = {
   location: "Central Java, Indonesia",
-  role: "student developer",
+  role: "founder of pandoo studio | student developer",
   focus: ["web development", "UI/UX", "creative projects"],
   mindset: "learn → build → break → repeat"
 };
