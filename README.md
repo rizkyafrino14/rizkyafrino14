@@ -6,7 +6,6 @@
 
 <div align="center">
 
-<img src="./pandoo-logo.png" width="75" alt="Pandoo Studio Logo"/>
 
 ### yo, i'm rizky 👋
 
